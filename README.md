@@ -6,7 +6,7 @@
 [![SHAP](https://img.shields.io/badge/SHAP-0.50.0-green.svg)](https://shap.readthedocs.io)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Kaggle](https://img.shields.io/badge/Kaggle-Notebook-20BEFF.svg)](https://www.kaggle.com/datasets/mdsajjadullah/fairxai-fraud-detection-and-fairness-audit)
-[![HuggingFace](https://img.shields.io/badge/🤗-HuggingFace-yellow)](YOUR_HF_LINK)
+[![HuggingFace](https://img.shields.io/badge/🤗-HuggingFace-yellow)](https://huggingface.co/datasets/mdsajjadullah/fairxai-shap-eds-fraud-detection)
 
 ---
 
@@ -143,6 +143,6 @@ If you use this work, please cite:
 ## 👤 Author
 
 **Md. Sajjad Ullah**  
-🔗 Kaggle: [mdsajjadullah](https://kaggle.com/mdsajjadullah)  
-🔗 GitHub: YOUR_GITHUB  
-🔗 HuggingFace: YOUR_HF
+🔗 Kaggle: https://www.kaggle.com/datasets/mdsajjadullah/fairxai-fraud-detection-and-fairness-
+🔗 GitHub: https://github.com/MdSajjadUllah/FairXAI-FraudDetection
+🔗 HuggingFace: https://huggingface.co/datasets/mdsajjadullah/fairxai-shap-eds-fraud-detection
