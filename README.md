@@ -5,7 +5,7 @@
 [![XGBoost](https://img.shields.io/badge/XGBoost-3.2.0-orange.svg)](https://xgboost.ai)
 [![SHAP](https://img.shields.io/badge/SHAP-0.50.0-green.svg)](https://shap.readthedocs.io)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Kaggle](https://img.shields.io/badge/Kaggle-Notebook-20BEFF.svg)](YOUR_KAGGLE_LINK)
+[![Kaggle](https://img.shields.io/badge/Kaggle-Notebook-20BEFF.svg)](https://www.kaggle.com/datasets/mdsajjadullah/fairxai-fraud-detection-and-fairness-audit)
 [![HuggingFace](https://img.shields.io/badge/🤗-HuggingFace-yellow)](YOUR_HF_LINK)
 
 ---
